@@ -78,12 +78,12 @@
       "url": "https://aniflix.uno",
       "category": "ANIME"
     },
-     {
+    {
       "name": "AniDap",
       "url": "https://anikototv.bz/home",
       "category": "ANIME"
     },
-     {
+    {
       "name": "HiAnime",
       "url": "https://hianime.ba/home",
       "category": "ANIME"
@@ -93,17 +93,12 @@
       "url": "https://anikototv.bz/home",
       "category": "ANIME"
     },
-     {
+    {
       "name": "AnimeLok",
       "url": "https://animelok.in/",
       "category": "ANIME"
     },
     {
-      "name": "Animex",
-      "url": "https://anikototv.bz/home",
-      "category": "ANIME"
-    },
-     {
       "name": "AnikotoTv",
       "url": "https://anikototv.bz/home",
       "category": "ANIME"
@@ -113,22 +108,22 @@
       "url": "https://aniwaves.tv/home",
       "category": "ANIME"
     },
-     {
+    {
       "name": "AnimeTv",
       "url": "https://animetv.com.mx/",
       "category": "ANIME"
     },
-     {
+    {
       "name": "AnimeVerSe",
       "url": "https://animeverse-web.github.io/",
       "category": "ANIME"
     },
-     {
+    {
       "name": "AnimeNexus",
       "url": "https://anime.nexus/",
       "category": "ANIME"
     },
-     {
+    {
       "name": "SenepaiFlix",
       "url": "https://senpaiflix.fun/home",
       "category": "ANIME"
@@ -138,7 +133,7 @@
       "url": "https://animesalt.cx/category/language/hindi/",
       "category": "ANIME"
     },
-     {
+    {
       "name": "OtaNox",
       "url": "https://otanox.online/",
       "category": "ANIME"
