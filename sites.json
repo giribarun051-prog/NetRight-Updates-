@@ -103,6 +103,21 @@
       "url": "https://aniwaves.tv/home",
       "category": "ANIME"
     },
+     {
+      "name": "AnimeTv",
+      "url": "https://animetv.com.mx/",
+      "category": "ANIME"
+    },
+     {
+      "name": "AnimeVerSe",
+      "url": "https://animeverse-web.github.io/",
+      "category": "ANIME"
+    },
+     {
+      "name": "AnimeNexus",
+      "url": "https://anime.nexus/",
+      "category": "ANIME"
+    },
     {
       "name": "AnimeSalt",
       "url": "https://animesalt.cx/category/language/hindi/",
