@@ -19,6 +19,11 @@
       "category": "MOVIES"
     },
     {
+      "name": "Zstream",
+      "url": "https://zstream.page.gd/?i=1",
+      "category": "MOVIES"
+    },
+    {
       "name": "TMouvies",
       "url": "https://tmovie.co/",
       "category": "MOVIES"
@@ -26,6 +31,21 @@
     {
       "name": "ArrowTv",
       "url": "https://arrowtv.net/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "FlixEr",
+      "url": "https://flixer.gd/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "CoreFlix",
+      "url": "https://coreflix.tv/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "7Mouvies",
+      "url": "https://7movies.ac/",
       "category": "MOVIES"
     },
     {
