@@ -10,6 +10,11 @@
   ],
   "sites": [
     {
+      "name": "TheOg",
+      "url": "https://theogpiratebot.online/",
+      "category": "MOVIES"
+    },
+    {
       "name": "GaiaFlix",
       "url": "https://gaiaflix.xyz/",
       "category": "MOVIES"
@@ -88,6 +93,11 @@
       "name": "Vidbox",
       "url": "https://vidbox.cx",
       "category": "SERIES"
+    },
+    {
+      "name": "OgAnine",
+      "url": "https://theogpiratebot.online/anime",
+      "category": "ANIME"
     },
     {
       "name": "ToonStream",
