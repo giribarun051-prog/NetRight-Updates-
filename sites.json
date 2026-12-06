@@ -175,6 +175,11 @@
       "category": "ANIME"
     },
     {
+      "name": "OgLive",
+      "url": "https://theogpiratebot.online/sports",
+      "category": "LIVE TV"
+    },
+    {
       "name": "Youtube",
       "url": "https://m.youtube.com/",
       "category": "LIVE TV"
