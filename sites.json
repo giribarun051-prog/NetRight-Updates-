@@ -96,6 +96,11 @@
       "category": "MOVIES"
     },
     {
+      "name": "ToonPlay",
+      "url": "https://toonplay.in/",
+      "category": "ANIME"
+    },
+    {
       "name": "OgAnine",
       "url": "https://theogpiratebot.online/anime",
       "category": "ANIME"
