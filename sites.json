@@ -1,3 +1,4 @@
+
 {
   "telegram_url": "https://t.me/mouviebox",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
@@ -173,8 +174,6 @@
       "name": "AnimeWorld",
       "url": "https://watchanimeworld.one",
       "category": "ANIME"
-    },
-      "category": "LIVE TV"
     }
   ]
 }
