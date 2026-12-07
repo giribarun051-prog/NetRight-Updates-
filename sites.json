@@ -11,6 +11,11 @@
   ],
   "sites": [
     {
+      "name": "DekhoFun",
+      "url": "https://www.dekho.fun/",
+      "category": "MOVIES"
+    },
+    {
       "name": "TheOg",
       "url": "https://theogpiratebot.online/",
       "category": "MOVIES"
