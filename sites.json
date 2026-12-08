@@ -1,4 +1,3 @@
-
 {
   "telegram_url": "https://t.me/mouviebox",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
@@ -8,6 +7,12 @@
   "update_message": "Notun Live TV tab ebong features eseche! Update korun.",
   "blocked_domains": [
     "example-popunder.com"
+  ],
+  "embed_servers": [
+    "https://bingeapi.st",
+    "https://vidsrc.to",
+    "https://peachify.net",
+    "https://embed.vidrift.net/embed"
   ],
   "sites": [
     {
