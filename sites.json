@@ -1,6 +1,8 @@
 {
   "telegram_url": "https://t.me/mouviebox",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
+  "stream_proxy": "",
+  "enable_stream_proxy": true,
   "default_tab": "MOVIES",
   "announcement": "",
   "latest_version_code": 8,
@@ -22,205 +24,45 @@
     "https://vidsrc.sh"
   ],
   "sites": [
-    {
-      "name": "Zenox",
-      "url": "https://zenox.lol/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "MaltiMouvie",
-      "url": "https://m1.multimovies.bar/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "FPrime",
-      "url": "https://fprime.at/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "Nexa",
-      "url": "https://nexa.mov/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "DekhoFun",
-      "url": "https://www.dekho.fun/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "TheOg",
-      "url": "https://theogpiratebot.online/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "GaiaFlix",
-      "url": "https://gaiaflix.xyz/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "NetOut",
-      "url": "https://netout.pages.dev/browse",
-      "category": "MOVIES"
-    },
-    {
-      "name": "Zstream",
-      "url": "https://zstream.page.gd/?i=1",
-      "category": "MOVIES"
-    },
-    {
-      "name": "TMouvies",
-      "url": "https://tmovie.co/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "ArrowTv",
-      "url": "https://arrowtv.net/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "FlixEr",
-      "url": "https://flixer.gd/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "CoreFlix",
-      "url": "https://coreflix.tv/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "7Mouvies",
-      "url": "https://7movies.ac/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "MeowTv",
-      "url": "https://meowtv.ru/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "SkyFlixer",
-      "url": "https://skyflixer.fun/browse",
-      "category": "MOVIES"
-    },
-    {
-      "name": "MovySx",
-      "url": "https://www.movy.sx/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "FlexEo",
-      "url": "https://flixeo.tv/home",
-      "category": "MOVIES"
-    },
-    {
-      "name": "ThugTv",
-      "url": "https://thugtv.st/search",
-      "category": "MOVIES"
-    },
-    {
-      "name": "CineBy",
-      "url": "https://cineby.ws/movies/genre/crime",
-      "category": "MOVIES"
-    },
-    {
-      "name": "Goshtflix",
-      "url": "https://ghostflix.st/",
-      "category": "MOVIES"
-    },
-    {
-      "name": "Vidbox",
-      "url": "https://vidbox.cx",
-      "category": "MOVIES"
-    },
-    {
-      "name": "ToonPlay",
-      "url": "https://toonplay.in/",
-      "category": "ANIME"
-    },
-    {
-      "name": "MAnime",
-      "url": "https://multinime.site/",
-      "category": "ANIME"
-    },
-    {
-      "name": "OgAnine",
-      "url": "https://theogpiratebot.online/anime",
-      "category": "ANIME"
-    },
-    {
-      "name": "ToonStream",
-      "url": "https://tooniboy.xyz/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniFlix",
-      "url": "https://aniflix.uno",
-      "category": "ANIME"
-    },
-    {
-      "name": "WathcAnime",
-      "url": "https://watchanimez.me/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "HiAnime",
-      "url": "https://hianime.ba/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "18+Anime",
-      "url": "https://anikototv.bz/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeLok",
-      "url": "https://animelok.in/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniWave",
-      "url": "https://aniwaves.tv/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeTv",
-      "url": "https://animetv.com.mx/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeVerSe",
-      "url": "https://animeverse-web.github.io/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeNexus",
-      "url": "https://anime.nexus/",
-      "category": "ANIME"
-    },
-    {
-      "name": "SenepaiFlix",
-      "url": "https://senpaiflix.fun/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeSalt",
-      "url": "https://animesalt.cx/category/language/hindi/",
-      "category": "ANIME"
-    },
-    {
-      "name": "OtaNox",
-      "url": "https://otanox.online/",
-      "category": "ANIME"
-    },
-    {
-      "name": "GoGoAnime",
-      "url": "https://anitaku.io/browse/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeWorld",
-      "url": "https://watchanimeworld.one",
-      "category": "ANIME"
-    }
+    { "name": "Zenox", "url": "https://zenox.lol/", "category": "MOVIES" },
+    { "name": "MultiMovie", "url": "https://m1.multimovies.bar/", "category": "MOVIES" },
+    { "name": "FPrime", "url": "https://fprime.at/", "category": "MOVIES" },
+    { "name": "Nexa", "url": "https://nexa.mov/", "category": "MOVIES" },
+    { "name": "DekhoFun", "url": "https://www.dekho.fun/", "category": "MOVIES" },
+    { "name": "TheOg", "url": "https://theogpiratebot.online/", "category": "MOVIES" },
+    { "name": "GaiaFlix", "url": "https://gaiaflix.xyz/", "category": "MOVIES" },
+    { "name": "NetOut", "url": "https://netout.pages.dev/browse", "category": "MOVIES" },
+    { "name": "Zstream", "url": "https://zstream.page.gd/?i=1", "category": "MOVIES" },
+    { "name": "TMovies", "url": "https://tmovie.co/", "category": "MOVIES" },
+    { "name": "ArrowTv", "url": "https://arrowtv.net/", "category": "MOVIES" },
+    { "name": "FlixEr", "url": "https://flixer.gd/", "category": "MOVIES" },
+    { "name": "CoreFlix", "url": "https://coreflix.tv/", "category": "MOVIES" },
+    { "name": "7Movies", "url": "https://7movies.ac/", "category": "MOVIES" },
+    { "name": "MeowTv", "url": "https://meowtv.ru/", "category": "MOVIES" },
+    { "name": "SkyFlixer", "url": "https://skyflixer.fun/browse", "category": "MOVIES" },
+    { "name": "MovySx", "url": "https://www.movy.sx/", "category": "MOVIES" },
+    { "name": "FlixEo", "url": "https://flixeo.tv/home", "category": "MOVIES" },
+    { "name": "ThugTv", "url": "https://thugtv.st/search", "category": "MOVIES" },
+    { "name": "CineBy", "url": "https://cineby.ws/movies/genre/crime", "category": "MOVIES" },
+    { "name": "Ghostflix", "url": "https://ghostflix.st/", "category": "MOVIES" },
+    { "name": "Vidbox", "url": "https://vidbox.cx", "category": "MOVIES" },
+
+    { "name": "ToonPlay", "url": "https://toonplay.in/", "category": "ANIME" },
+    { "name": "MAnime", "url": "https://multinime.site/", "category": "ANIME" },
+    { "name": "ToonStream", "url": "https://tooniboy.xyz/home", "category": "ANIME" },
+    { "name": "AniFlix", "url": "https://aniflix.uno", "category": "ANIME" },
+    { "name": "WatchAnime", "url": "https://watchanimez.me/home", "category": "ANIME" },
+    { "name": "HiAnime", "url": "https://hianime.ba/home", "category": "ANIME" },
+    { "name": "18+Anime", "url": "https://anikototv.bz/home", "category": "ANIME" },
+    { "name": "AnimeLok", "url": "https://animelok.in/", "category": "ANIME" },
+    { "name": "AniWave", "url": "https://aniwaves.tv/home", "category": "ANIME" },
+    { "name": "AnimeTv", "url": "https://animetv.com.mx/", "category": "ANIME" },
+    { "name": "AnimeVerse", "url": "https://animeverse-web.github.io/", "category": "ANIME" },
+    { "name": "AnimeNexus", "url": "https://anime.nexus/", "category": "ANIME" },
+    { "name": "SenpaiFlix", "url": "https://senpaiflix.fun/home", "category": "ANIME" },
+    { "name": "AnimeSalt", "url": "https://animesalt.cx/category/language/hindi/", "category": "ANIME" },
+    { "name": "OtaNox", "url": "https://otanox.online/", "category": "ANIME" },
+    { "name": "GoGoAnime", "url": "https://anitaku.io/browse/", "category": "ANIME" },
+    { "name": "AnimeWorld", "url": "https://watchanimeworld.one", "category": "ANIME" }
   ]
 }
