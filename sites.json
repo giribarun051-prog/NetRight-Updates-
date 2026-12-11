@@ -16,6 +16,26 @@
   ],
   "sites": [
     {
+      "name": "Zenox",
+      "url": "https://zenox.lol/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "MaltiMouvie",
+      "url": "https://m1.multimovies.bar/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "FPrime",
+      "url": "https://fprime.at/",
+      "category": "MOVIES"
+    },
+    {
+      "name": "Nexa",
+      "url": "https://nexa.mov/",
+      "category": "MOVIES"
+    },
+    {
       "name": "DekhoFun",
       "url": "https://www.dekho.fun/",
       "category": "MOVIES"
@@ -108,6 +128,11 @@
     {
       "name": "ToonPlay",
       "url": "https://toonplay.in/",
+      "category": "ANIME"
+    },
+    {
+      "name": "MAnime",
+      "url": "https://multinime.site/",
       "category": "ANIME"
     },
     {
