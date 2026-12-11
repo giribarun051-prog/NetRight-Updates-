@@ -49,6 +49,7 @@
 
     { "name": "ToonPlay", "url": "https://toonplay.in/", "category": "ANIME" },
     { "name": "MAnime", "url": "https://multinime.site/", "category": "ANIME" },
+    { "name": "AniDisk", "url": "https://anidisk.org/", "category": "ANIME" },
     { "name": "ToonStream", "url": "https://tooniboy.xyz/home", "category": "ANIME" },
     { "name": "AniFlix", "url": "https://aniflix.uno", "category": "ANIME" },
     { "name": "WatchAnime", "url": "https://watchanimez.me/home", "category": "ANIME" },
