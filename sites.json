@@ -4,15 +4,22 @@
   "default_tab": "MOVIES",
   "announcement": "",
   "latest_version_code": 8,
+  "app_version_code": 8,
+  "app_version_name": "1.8",
+  "telegram_update_url": "https://t.me/mouviebox",
   "update_message": "Notun Live TV tab ebong features eseche! Update korun.",
+  "domains": [
+    "example-popunder.com"
+  ],
+  "patterns": [],
   "blocked_domains": [
     "example-popunder.com"
   ],
   "embed_servers": [
-    "https://bingeapi.st",
-    "https://vidsrc.to",
     "https://peachify.net",
-    "https://embed.vidrift.net/embed"
+    "https://vidsrc.icu",
+    "https://nxsha.space",
+    "https://vidsrc.sh"
   ],
   "sites": [
     {
