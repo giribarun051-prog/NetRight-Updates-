@@ -5,9 +5,9 @@
   "enable_stream_proxy": true,
   "default_tab": "MOVIES",
   "announcement": "",
-  "latest_version_code": 8,
-  "app_version_code": 8,
-  "app_version_name": "1.8",
+  "latest_version_code": 9,
+  "app_version_code": 9,
+  "app_version_name": "1.9",
   "telegram_update_url": "https://t.me/mouviebox",
   "update_message": "Notun Live TV tab ebong features eseche! Update korun.",
   "domains": [
