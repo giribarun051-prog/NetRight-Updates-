@@ -29,6 +29,7 @@
     { "name": "SnugTv", "url": "https://snugtv.one/", "category": "MOVIES" },
     { "name": "Zenox", "url": "https://zenox.lol/", "category": "MOVIES" },
     { "name": "MultiMovie", "url": "https://m1.multimovies.bar/", "category": "MOVIES" },
+    { "name": "CatFlix", "url": "https://catflix.mov/", "category": "MOVIES" },
     { "name": "FPrime", "url": "https://fprime.at/", "category": "MOVIES" },
     { "name": "Nexa", "url": "https://nexa.mov/", "category": "MOVIES" },
     { "name": "DekhoFun", "url": "https://www.dekho.fun/", "category": "MOVIES" },
