@@ -27,6 +27,7 @@
   "sites": [
     { "name": "CineMirror", "url": "https://cinemirror.site/", "category": "MOVIES" },
     { "name": "SnugTv", "url": "https://snugtv.one/", "category": "MOVIES" },
+    { "name": "PlayHD4U", "url": "https://hdplay4u.tv/", "category": "MOVIES" },
     { "name": "Zenox", "url": "https://zenox.lol/", "category": "MOVIES" },
     { "name": "MultiMovie", "url": "https://m1.multimovies.bar/", "category": "MOVIES" },
     { "name": "CatFlix", "url": "https://catflix.mov/", "category": "MOVIES" },
