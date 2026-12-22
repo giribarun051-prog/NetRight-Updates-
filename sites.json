@@ -26,6 +26,7 @@
   ],
   "sites": [
     { "name": "ZFlick", "url": "https://zflick.netlify.app/", "category": "MOVIES" },
+    { "name": "PVRPLAY", "url": "https://dbhnmkjasgbvsdkjbskkvnskjbfckldsnckjbckjnxkjcsknxjvkjxnvcxknvku.pvrplay.fun/", "category": "MOVIES" },
     { "name": "CineMirror", "url": "https://cinemirror.site/", "category": "MOVIES" },
     { "name": "SnugTv", "url": "https://snugtv.one/", "category": "MOVIES" },
     { "name": "PlayHD4U", "url": "https://hdplay4u.tv/", "category": "MOVIES" },
