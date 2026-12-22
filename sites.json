@@ -42,6 +42,7 @@
     { "name": "TheOg", "url": "https://theogpiratebot.online/", "category": "MOVIES" },
     { "name": "GaiaFlix", "url": "https://gaiaflix.xyz/", "category": "MOVIES" },
     { "name": "NetMiroor", "url": "https://netmirror.fast/", "category": "MOVIES" },
+    { "name": "Dulo", "url": "https://dulo.foo/", "category": "MOVIES" },
     { "name": "Zstream", "url": "https://zstream.page.gd/?i=1", "category": "MOVIES" },
     { "name": "TMovies", "url": "https://tmovie.co/", "category": "MOVIES" },
     { "name": "ArrowTv", "url": "https://arrowtv.net/", "category": "MOVIES" },
@@ -54,7 +55,7 @@
     { "name": "FlixEo", "url": "https://flixeo.tv/home", "category": "MOVIES" },
     { "name": "ThugTv", "url": "https://thugtv.st/search", "category": "MOVIES" },
     { "name": "CineBy", "url": "https://cineby.ws/movies/genre/crime", "category": "MOVIES" },
-    { "name": "Ghostflix", "url": "https://ghostflix.st/", "category": "MOVIES" },
+    { "name": "Binger", "url": "https://bingr.st/home", "category": "MOVIES" },
     { "name": "Vidbox", "url": "https://vidbox.cx", "category": "MOVIES" },
 
     { "name": "ToonPlay", "url": "https://toonplay.in/", "category": "ANIME" },
