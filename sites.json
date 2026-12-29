@@ -18,11 +18,21 @@
     "example-popunder.com"
   ],
   "embed_servers": [
-    "https://peachify.net",
+    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
+    "https://api.aniflow.cc/embed/movie/{id}/audio=%22hindi%22|https://api.aniflow.cc/embed/tv/{id}/{e}/audio=%22hindi%22?season={s}",
+    "https://embed.cinelite.st/movie/{id}|https://embed.cinelite.st/tv/{id}/{s}/{e}",
+    "https://api.codespecters.com/embed/movie/{id}?apikey=nx_1ead541c6db2a50754afbbc01a78802d|https://api.codespecters.com/embed/tv/{id}/{s}/{e}?apikey=nx_1ead541c6db2a50754afbbc01a78802d",
+    "https://peachify.net/embed/movie/{id}|https://peachify.net/embed/tv/{id}/{s}/{e}",
+    "https://vidbolt.xyz/movie/{id}|https://vidbolt.xyz/tv/{id}/{s}/{e}",
+    "https://nxsha.space/embed/movie/{id}|https://nxsha.space/embed/tv/{id}/{s}/{e}",
+    "https://vidsrc.sh/embed/movie/{id}|https://vidsrc.sh/embed/tv/{id}/{s}/{e}",
+    "https://player.cinemirror.online/movie/{id}?key=pk_cnwvmIPk5iUHt7uS6aroE5Zz|https://player.cinemirror.online/tv/{id}/{s}/{e}?key=pk_cnwvmIPk5iUHt7uS6aroE5Zz",
+    "https://vidora.ac/movie/{id}|https://vidora.ac/tv/{id}/{s}/{e}",
+    "https://zxcstream.cc/player/movie/{id}?dubLang=hi&server=1&autoplay=true|https://zxcstream.cc/player/tv/{id}/{s}/{e}?dubLang=hi&server=1&autoplay=true",
+    "https://www.viduki.net/1/movie/{id}|https://www.viduki.net/1/tv/{id}/{s}/{e}",
+    "https://vidnest.fun/movie/{id}|https://vidnest.fun/tv/{id}/{s}/{e}",
     "https://bingeapi.st",
-    "https://nxsha.space",
-    "https://autoembed.me",
-    "https://vidsrc.sh"
+    "https://autoembed.me"
   ],
   "sites": [
     { "name": "ZFlick", "url": "https://zflick.netlify.app/", "category": "MOVIES" },
