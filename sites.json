@@ -20,15 +20,12 @@
   ],
   "embed_servers": [
     "embed_servers": [
+  "embed_servers": [
   "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
-  "https://vidcore.org/embed/movie/{id}|https://vidcore.org/embed/tv/{id}/{s}/{e}"
-],
-"tv_embed_servers": [
-  "https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
-  "https://vidcore.org/embed/tv/{id}/{s}/{e}",
-  "https://autoembed.me/tv/tmdb/{id}-{s}-{e}"
-],
-"anime_embed_server": "https://embed.vidrift.net/embed/anilist/{anilist_id}/{episode}"
+  "https://vidcore.org/embed/movie/{id}|https://vidcore.org/embed/tv/{id}/{s}/{e}",
+  "https://autoembed.me/tv/tmdb/{id}-{s}-{e}",
+  "https://embedmaster.link/movie/{id}|https://embedmaster.link/tv/{id}/{s}/{e}"
+]
   "sites": [
     {
       "name": "ZFlick",
