@@ -22,10 +22,15 @@
     "https://vidnest.fun/movie/{id}|https://vidnest.fun/tv/{id}/{s}/{e}",
     "https://vidcore.org/embed/movie/{id}|https://vidcore.org/embed/tv/{id}/{s}/{e}",
     "https://embedmaster.link/movie/{id}|https://embedmaster.link/tv/{id}/{s}/{e}",
-    "https://vidy.st/movie/{id}|https://vidy.st/tv/{id}/{s}/{e}"
+    "https://vidy.st/movie/{id}|https://vidy.st/tv/{id}/{s}/{e}",
+    "https://player.vidgold.net/embed/movie/{id}|https://player.vidgold.net/embed/tv/{id}/{s}/{e}",
+    "https://vidsrc.buzz/embed/movie/{id}|https://vidsrc.buzz/embed/tv/{id}/{s}/{e}",
+    "https://braflix.dev/embed/movie/{id}|https://braflix.dev/embed/tv/{id}/{s}/{e}",
+    "https://vidly.pro/movie/{id}|https://vidly.pro/tv/{id}/{s}/{e}"
   ],
   "anime_embed_servers": [
-    "https://vidy.st/anime/{anilist_id}/{e}"
+    "https://vidy.st/anime/{anilist_id}/{e}",
+    "https://vidly.pro/anime/mal/{mal_id}/{e}/sub"
   ],
   "sites": [
     {
