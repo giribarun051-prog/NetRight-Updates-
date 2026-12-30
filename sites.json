@@ -1,3 +1,4 @@
+
 {
   "telegram_url": "https://t.me/mouviebox",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
@@ -18,17 +19,9 @@
     "example-popunder.com"
   ],
   "embed_servers": [
-    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
-    "https://api.aniflow.cc/embed/movie/{id}/audio=%22hindi%22|https://api.aniflow.cc/embed/tv/{id}/{e}/audio=%22hindi%22?season={s}",
-    "https://embed.
-    "https://vidsrc.sh/embed/movie/{id}|https://vidsrc.sh/embed/tv/{id}/{s}/{e}",
-    "https://vidora.ac/movie/{id}|https://vidora.ac/tv/{id}/{s}/{e}",
-    "https://zxcstream.cc/player/movie/{id}?dubLang=hi&server=1&autoplay=true|https://zxcstream.cc/player/tv/{id}/{s}/{e}?dubLang=hi&server=1&autoplay=true",
-    "https://www.viduki.net/1/movie/{id}|https://www.viduki.net/1/tv/{id}/{s}/{e}",
-    "https://vidnest.fun/movie/{id}|https://vidnest.fun/tv/{id}/{s}/{e}",
-    "https://bingeapi.st",
-    "https://autoembed.me"
+    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}"
   ],
+  "anime_embed_server": "https://embed.vidrift.net/embed/anilist/{anilist_id}/{episode}",
   "sites": [
     { "name": "ZFlick", "url": "https://zflick.netlify.app/", "category": "MOVIES" },
     { "name": "PVRPLAY", "url": "https://dbhnmkjasgbvsdkjbskkvnskjbfckldsnckjbckjnxkjcsknxjvkjxnvcxknvku.pvrplay.fun/", "category": "MOVIES" },
@@ -63,7 +56,6 @@
     { "name": "CineBy", "url": "https://cineby.ws/movies/genre/crime", "category": "MOVIES" },
     { "name": "Binger", "url": "https://bingr.st/home", "category": "MOVIES" },
     { "name": "Vidbox", "url": "https://vidbox.cx", "category": "MOVIES" },
-
     { "name": "ToonPlay", "url": "https://toonplay.in/", "category": "ANIME" },
     { "name": "MAnime", "url": "https://multinime.site/", "category": "ANIME" },
     { "name": "AniDisk", "url": "https://anidisk.org/", "category": "ANIME" },
