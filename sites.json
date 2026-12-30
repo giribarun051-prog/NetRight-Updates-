@@ -18,10 +18,10 @@
     "example-popunder.com"
   ],
   "embed_servers": [
-    "https://server1.example.invalid/embed/movie/{id}|https://server1.example.invalid/embed/tv/{id}/{s}/{e}",
-    "https://server2.example.invalid/embed/movie/{id}|https://server2.example.invalid/embed/tv/{id}/{s}/{e}",
-    "https://server3.example.invalid/embed/movie/{id}|https://server3.example.invalid/embed/tv/{id}/{s}/{e}",
-    "https://server4.example.invalid/embed/movie/{id}|https://server4.example.invalid/embed/tv/{id}/{s}/{e}"
+    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
+    "https://vidnest.fun/movie/{id}|https://vidnest.fun/tv/{id}/{s}/{e}",
+    "https://vidcore.org/embed/movie/{id}|https://vidcore.org/embed/tv/{id}/{s}/{e}",
+    "https://embedmaster.link/movie/{id}|https://embedmaster.link/tv/{id}/{s}/{e}"
   ],
   "sites": [
     {
@@ -190,119 +190,4 @@
       "category": "MOVIES"
     },
     {
-      "name": "ToonPlay",
-      "url": "https://toonplay.in/",
-      "category": "ANIME"
-    },
-    {
-      "name": "MAnime",
-      "url": "https://multinime.site/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniDisk",
-      "url": "https://anidisk.org/",
-      "category": "ANIME"
-    },
-    {
-      "name": "EnmaLol",
-      "url": "https://www.enma.lol/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniPm",
-      "url": "https://anipm.pk/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniDream",
-      "url": "https://anidream.to/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniMax",
-      "url": "https://animex.one/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "JustAnime",
-      "url": "https://justanime.to/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniClover",
-      "url": "https://aniclover.cc/",
-      "category": "ANIME"
-    },
-    {
-      "name": "ToonStream",
-      "url": "https://tooniboy.xyz/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniFlix",
-      "url": "https://aniflix.uno",
-      "category": "ANIME"
-    },
-    {
-      "name": "WatchAnime",
-      "url": "https://watchanimez.me/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "HiAnime",
-      "url": "https://hianime.ba/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeLok",
-      "url": "https://animelok.in/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AniWave",
-      "url": "https://aniwaves.tv/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeTv",
-      "url": "https://animetv.com.mx/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeVerse",
-      "url": "https://animeverse-web.github.io/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeNexus",
-      "url": "https://anime.nexus/",
-      "category": "ANIME"
-    },
-    {
-      "name": "SenpaiFlix",
-      "url": "https://senpaiflix.fun/home",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeSalt",
-      "url": "https://animesalt.cx/category/language/hindi/",
-      "category": "ANIME"
-    },
-    {
-      "name": "OtaNox",
-      "url": "https://otanox.online/",
-      "category": "ANIME"
-    },
-    {
-      "name": "GoGoAnime",
-      "url": "https://anitaku.io/browse/",
-      "category": "ANIME"
-    },
-    {
-      "name": "AnimeWorld",
-      "url": "https://watchanimeworld.one",
-      "category": "ANIME"
-    }
-  ]
-}
+      "name": "ToonPlay
