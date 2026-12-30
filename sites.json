@@ -26,7 +26,6 @@
     "https://vidbolt.xyz/movie/{id}|https://vidbolt.xyz/tv/{id}/{s}/{e}",
     "https://nxsha.space/embed/movie/{id}|https://nxsha.space/embed/tv/{id}/{s}/{e}",
     "https://vidsrc.sh/embed/movie/{id}|https://vidsrc.sh/embed/tv/{id}/{s}/{e}",
-    "https://player.cinemirror.online/movie/{id}?key=pk_cnwvmIPk5iUHt7uS6aroE5Zz|https://player.cinemirror.online/tv/{id}/{s}/{e}?key=pk_cnwvmIPk5iUHt7uS6aroE5Zz",
     "https://vidora.ac/movie/{id}|https://vidora.ac/tv/{id}/{s}/{e}",
     "https://zxcstream.cc/player/movie/{id}?dubLang=hi&server=1&autoplay=true|https://zxcstream.cc/player/tv/{id}/{s}/{e}?dubLang=hi&server=1&autoplay=true",
     "https://www.viduki.net/1/movie/{id}|https://www.viduki.net/1/tv/{id}/{s}/{e}",
