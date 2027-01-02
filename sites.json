@@ -1,4 +1,3 @@
-
 {
   "telegram_url": "https://t.me/zflickhd",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
@@ -15,7 +14,8 @@
   "patterns": [],
   "blocked_domains": [],
   "embed_servers": [
-    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}"
+    "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
+    "https://mapple.fun/watch/movie/{id}?autoPlay=true|https://mapple.fun/watch/tv/{id}-{season}-{episode}?autoPlay=true"
   ],
   "sites": [
     {
