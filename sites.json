@@ -1,37 +1,30 @@
+
 {
   "telegram_url": "https://t.me/mouviebox",
   "tmdb_proxy_url": "https://tmdb-proxy.giribarun051.workers.dev",
   "stream_proxy": "",
-  "enable_stream_proxy": true,
+  "enable_stream_proxy": false,
+
   "default_tab": "MOVIES",
   "announcement": "",
+
   "latest_version_code": 10,
   "app_version_code": 10,
   "app_version_name": "2.1",
+
   "telegram_update_url": "https://t.me/mouviebox",
   "update_message": "Notun Live TV tab ebong features eseche! Update korun.",
-  "domains": [
-    "example-popunder.com"
-  ],
+
+  "domains": [],
   "patterns": [],
-  "blocked_domains": [
-    "example-popunder.com"
-  ],
+  "blocked_domains": [],
+
   "embed_servers": [
     "https://embed.vidrift.net/embed/movie/{id}|https://embed.vidrift.net/embed/tv/{id}/{s}/{e}",
-    "https://vidnest.fun/movie/{id}|https://vidnest.fun/tv/{id}/{s}/{e}",
-    "https://vidcore.org/embed/movie/{id}|https://vidcore.org/embed/tv/{id}/{s}/{e}",
-    "https://embedmaster.link/movie/{id}|https://embedmaster.link/tv/{id}/{s}/{e}",
     "https://vidy.st/movie/{id}|https://vidy.st/tv/{id}/{s}/{e}",
-    "https://player.vidgold.net/embed/movie/{id}|https://player.vidgold.net/embed/tv/{id}/{s}/{e}",
-    "https://vidsrc.buzz/embed/movie/{id}|https://vidsrc.buzz/embed/tv/{id}/{s}/{e}",
-    "https://braflix.dev/embed/movie/{id}|https://braflix.dev/embed/tv/{id}/{s}/{e}",
-    "https://vidly.pro/movie/{id}|https://vidly.pro/tv/{id}/{s}/{e}"
+    "https://player.vidgold.net/embed/movie/{id}|https://player.vidgold.net/embed/tv/{id}/{s}/{e}"
   ],
-  "anime_embed_servers": [
-    "https://vidy.st/anime/{anilist_id}/{e}",
-    "https://vidly.pro/anime/mal/{mal_id}/{e}/sub"
-  ],
+
   "sites": [
     {
       "name": "ZFlick",
